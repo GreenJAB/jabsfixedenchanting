@@ -12,6 +12,7 @@
     "enchanting.AnvilBlockMixin",
     "enchanting.AttributesMixin",
     "enchanting.BlockEntityMixin",
+    "enchanting.BlocksMixin",
     "enchanting.ChiseledBookshelfBlockEntityMixin",
     "enchanting.ChiseledBookshelfBlockInvoker",
     "enchanting.CombatRulesMixin",
