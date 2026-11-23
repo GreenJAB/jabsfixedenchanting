@@ -15,6 +15,7 @@ import java.util.function.ToIntFunction;
 public class GameRuleRegistry {
     public static final GameRuleCategory JABSFIXEDENCHANTING = GameRuleCategory.register(JabsFixedEnchanting.id("aaa_jabsfixedenchanting"));
 
+    public static GameRule<Boolean> BETTER_ANVIL_AND_ETABLE;
     public static GameRule<Boolean> ANVIL_BREAKS;
     public static GameRule<Integer> ENCHANT_CAPACITY_PERCENTAGE;
     public static GameRule<Integer> SUPER_ENCHANT_CHANCE;
@@ -30,6 +31,7 @@ public class GameRuleRegistry {
 
     public static void registerGameRules() {
         System.out.println("register GameRules");
+        BETTER_ANVIL_AND_ETABLE = registerBoolean("better_anvil_and_etable", true);
         ANVIL_BREAKS = registerBoolean("anvil_breaks", true);
         ENCHANT_CAPACITY_PERCENTAGE = registerInteger("enchant_capacity_percentage", 54, 1, 100);
         SUPER_ENCHANT_CHANCE = registerInteger("super_enchant_chance", 5, 0, 100);
