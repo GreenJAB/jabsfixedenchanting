@@ -194,6 +194,7 @@ public class NewEnchantmentMenu extends AbstractContainerMenu {
             List<ItemStack> chosenItemStacks = new ArrayList<>();
             this.access.execute((world, tablePos) -> {
                 int bookShelfCount = JabsFixedEnchantmentHelper.countAccessibleBookshelves(world, tablePos);
+                this.random.setSeed(random.nextLong()+tablePos.asLong());
                 for (int i=0; i<bookShelfCount; i++) {
                     int randomIndex = this.random.nextInt(EnchantingTableBlock.BOOKSHELF_OFFSETS.size());
                     if (!JabsFixedEnchantmentHelper.canAccessBlock(world, tablePos, EnchantingTableBlock.BOOKSHELF_OFFSETS.get(randomIndex), Blocks.CHISELED_BOOKSHELF)) continue;
