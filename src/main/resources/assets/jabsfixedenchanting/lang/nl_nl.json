@@ -1,0 +1,20 @@
+{
+    "container.grindstone.break_item": "Dit voorwerp zal breken",
+    "container.anvil": "Repareren en betoveren",
+    "container.netherite_anvil": "Repareren en betoveren (N)",
+    "container.anvil.fixed": "Voorwerp is niet beschadigd",
+    "container.anvil.combine": "Voorwerpen kunnen niet worden gecombineerd",
+    "container.anvil.enchant": "Betoveringen kunnen niet worden toegevoegd",
+    "container.anvil.mending": "OP-voorwerpen -> Geen Herstellingsbetovering",
+    "container.anvil.over": "Te sterk betoverd",
+    "container.anvil.change": "Niets veranderd",
+    "container.anvil.name": "Hernoemingskosten: %s",
+    "container.anvil.repair": "Reparatiekosten: %s",
+    "container.anvil.cost": "Betoveringskosten: %s",
+    "advancements.nether.repair_over_gear.title": "Meesterschap in vakmanschap",
+    "advancements.nether.repair_over_gear.description": "Repareer overmatig betoverde uitrusting in een netherieten aambeeld",
+    "gamerule.fixedminecraft.tomes_increase_level": "Boekdelen verhogen het betoveringsniveau",
+    "gamerule.fixedminecraft.tomes_increase_level.description": "Door twee boekdelen met Scherpte IV te combineren, krijg je Scherpte V",
+    "gamerule.fixedminecraft.one_to_one_lapis_cost": "Eén-op-één-lazuurkosten",
+    "gamerule.fixedminecraft.one_to_one_lapis_cost.description": "Laat de betoveringstafel het vereiste aantal levels aan lapis lazuli kosten in plaats van een tiende van dat aantal"
+}

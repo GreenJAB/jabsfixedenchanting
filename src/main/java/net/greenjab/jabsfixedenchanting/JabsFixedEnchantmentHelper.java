@@ -111,7 +111,7 @@ public class JabsFixedEnchantmentHelper {
                 bookShelfCount++;
             }
         }
-        bookShelfCount = Math.min(bookShelfCount, 15);
+        bookShelfCount = Math.min(bookShelfCount, 15) + 1;
         return bookShelfCount;
     }
 
