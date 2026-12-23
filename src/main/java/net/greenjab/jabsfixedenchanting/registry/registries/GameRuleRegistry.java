@@ -27,6 +27,7 @@ public class GameRuleRegistry {
     public static GameRule<Boolean> TOMES_INCREASE_LEVEL;
     public static GameRule<Boolean> ONE_TO_ONE_LAPIS_COST;
     public static GameRule<Boolean> GOLD_GEAR_AUTO_REPAIRS;
+    public static GameRule<Integer> CSHELF_PER_SHELF_SEARCH;
 
 
     public static void registerGameRules() {
@@ -44,6 +45,8 @@ public class GameRuleRegistry {
         TOMES_INCREASE_LEVEL = registerBoolean("tomes_increase_level", true);
         ONE_TO_ONE_LAPIS_COST = registerBoolean("one_to_one_lapis_cost", false);
         GOLD_GEAR_AUTO_REPAIRS = registerBoolean("gold_gear_auto_repairs", true);
+        CSHELF_PER_SHELF_SEARCH = registerInteger("cshelf_per_shelf_search", 1, 0, 10);
+
     }
 
     private static GameRule<Boolean> registerBoolean(String name, boolean defaultValue) {
