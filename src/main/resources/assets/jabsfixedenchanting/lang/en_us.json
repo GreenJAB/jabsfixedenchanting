@@ -20,6 +20,7 @@
     "advancements.nether.repair_over_gear.description": "Repair Over-Enchanted Gear within a Netherite Anvil",
 
     "gamerule.category.jabsfixedenchanting.aaa_jabsfixedenchanting": "Jabs Fixed Enchanting",
+    "gamerule.fixedminecraft.better_anvil_and_etable": "Better Anvil And Enchanting table",
     "gamerule.jabsfixedenchanting.anvil_breaks": "Anvil Breaks",
     "gamerule.jabsfixedenchanting.anvil_breaks.description": "Anvils have a 12% chance to take damage on use (does not affect falling anvils)",
     "gamerule.jabsfixedenchanting.villagers_biome_enchanted_books": "Librarians sell Enchanted Books based on Biome",
@@ -38,5 +39,6 @@
     "gamerule.fixedminecraft.tomes_increase_level": "Tomes Increase Level",
     "gamerule.fixedminecraft.tomes_increase_level.description": "Combining 2 Sharpness 4 Tomes make Sharpness 5",
     "gamerule.fixedminecraft.one_to_one_lapis_cost": "One to One Lapis Cost",
-    "gamerule.fixedminecraft.one_to_one_lapis_cost.description": "Let Enchanting table require the required level amount of lapis rather than cost level (1 tenth)"
+    "gamerule.fixedminecraft.one_to_one_lapis_cost.description": "Let Enchanting table require the required level amount of lapis rather than cost level (1 tenth)",
+    "gamerule.fixedminecraft.cshelf_per_shelf_search": "Chiseled Bookshelf Per Bookshelf Search"
 }
